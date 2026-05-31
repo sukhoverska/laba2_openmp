@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="ParallelFilter/ParallelFilter.vcxproj" />
+  <Project Path="ParallelFilter/ParallelFilter.vcxproj" Id="b8731dbd-2ccb-447a-835a-53ab79c20910" />
 </Solution>
